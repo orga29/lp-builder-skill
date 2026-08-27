@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【初回50%OFF】畑から、明日の食卓へ。有機野菜宅配ベジタブル・マルシェ</title>
+    <meta name="description" content="農薬・化学肥料不使用。契約農家から朝採れ直送でお届けする極上オーガニック野菜お試しセット。">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #2E7D32;
+            --primary-dark: #1B5E20;
+            --primary-light: #E8F5E9;
+            --accent: #E65100;
+            --accent-hover: #F57C00;
+            --bg-light: #FAFAEE;
+            --text-main: #2C3E50;
+            --text-sub: #546E7A;
+            --white: #FFFFFF;
+            --shadow-sm: 0 4px 6px rgba(0,0,0,0.05);
+            --shadow-md: 0 10px 25px rgba(46,125,50,0.12);
+            --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
+            --radius-md: 16px;
+            --radius-lg: 24px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-light);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-btn {
+            background: var(--accent);
+            color: var(--white);
+            padding: 0.6rem 1.4rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(230, 81, 0, 0.3);
+        }
+
+        .header-btn:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 4rem 0 5rem;
+            background: linear-gradient(180deg, #FFFFFF 0%, var(--bg-light) 100%);
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .badge-tag {
+            display: inline-block;
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 700;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-bottom: 1.2rem;
+            border: 1px solid rgba(46,125,50,0.2);
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 900;
+            line-height: 1.3;
+            margin-bottom: 1.2rem;
+            color: var(--primary-dark);
+        }
+
+        .hero-title span {
+            color: var(--accent);
+            background: linear-gradient(transparent 65%, #FFE0B2 65%);
+        }
+
+        .hero-desc {
+            font-size: 1.1rem;
+            color: var(--text-sub);
+            margin-bottom: 2rem;
+        }
+
+        .price-card {
+            background: var(--white);
+            border: 2px solid var(--primary);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-md);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .price-badge {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: #D32F2F;
+            color: white;
+            font-weight: 800;
+            padding: 0.3rem 1.2rem;
+            font-size: 0.85rem;
+            border-bottom-left-radius: 12px;
+        }
+
+        .price-old {
+            text-decoration: line-through;
+            color: #90A4AE;
+            font-size: 0.95rem;
+        }
+
+        .price-main {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--accent);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .cta-btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: linear-gradient(135deg, var(--accent) 0%, #F57C00 100%);
+            color: var(--white);
+            font-size: 1.3rem;
+            font-weight: 800;
+            padding: 1.2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(230, 81, 0, 0.4);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px) scale(1.01);
+            box-shadow: 0 15px 35px rgba(230, 81, 0, 0.5);
+        }
+
+        .hero-img-wrap {
+            position: relative;
+        }
+
+        .hero-img-wrap img {
+            width: 100%;
+            height: auto;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            object-fit: cover;
+        }
+
+        /* Problem Section */
+        .problem {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 1rem;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: var(--text-sub);
+            margin-bottom: 3.5rem;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .problem-card {
+            background: #FFFDE7;
+            border-left: 5px solid #FBC02D;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .problem-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            color: #F57F17;
+        }
+
+        /* Feature Section */
+        .features {
+            padding: 5rem 0;
+            background: var(--bg-light);
+        }
+
+        .feature-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+
+        .feature-item:nth-child(even) {
+            direction: rtl;
+        }
+
+        .feature-item:nth-child(even) .feature-text {
+            direction: ltr;
+        }
+
+        .feature-img img {
+            width: 100%;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-num {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--primary);
+            opacity: 0.3;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1;
+        }
+
+        .feature-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 1rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .voice-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .voice-card {
+            background: var(--bg-light);
+            border-radius: var(--radius-md);
+            padding: 2rem;
+            border: 1px solid rgba(46,125,50,0.1);
+            position: relative;
+        }
+
+        .stars {
+            color: #FFB300;
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .voice-user {
+            margin-top: 1.5rem;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--primary);
+        }
+
+        /* FAQ */
+        .faq {
+            padding: 5rem 0;
+            background: var(--bg-light);
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-q {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary-dark);
+            display: flex;
+            gap: 12px;
+        }
+
+        .faq-q::before {
+            content: "Q";
+            color: var(--accent);
+            font-weight: 900;
+        }
+
+        .faq-a {
+            margin-top: 0.8rem;
+            color: var(--text-sub);
+            padding-left: 28px;
+        }
+
+        /* Form / CTA Section */
+        .order-section {
+            padding: 5rem 0;
+            background: linear-gradient(180deg, var(--primary-light) 0%, #C8E6C9 100%);
+        }
+
+        .form-box {
+            max-width: 650px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 3rem 2.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--primary-dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            border: 2px solid #E0E0E0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-dark);
+            color: rgba(255,255,255,0.7);
+            text-align: center;
+            padding: 2rem 0;
+            font-size: 0.9rem;
+        }
+
+        /* Scroll Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Media Queries */
+        @media (max-width: 768px) {
+            .hero-grid, .feature-item {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .feature-item:nth-child(even) {
+                direction: ltr;
+            }
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            .form-box {
+                padding: 2rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            🌱 ベジタブル・マルシェ
+        </div>
+        <a href="#order-form" class="header-btn">今すぐ試してみる</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-text fade-in">
+                    <span class="badge-tag">農薬・化学肥料 100%不使用</span>
+                    <h1 class="hero-title">
+                        畑から、明日の食卓へ。<br>
+                        野菜本来の<span>「本物の旨味」</span>をお届け。
+                    </h1>
+                    <p class="hero-desc">
+                        契約農家から朝採れ直送。旬の極上オーガニック野菜8〜10種が入った初回限定お試しボックス。
+                    </p>
+
+                    <div class="price-card">
+                        <span class="price-badge">50% OFF</span>
+                        <div class="price-old">通常価格 3,980円（税込）</div>
+                        <div class="price-main">初回限定 1,980円 <span style="font-size: 1rem; color: var(--text-main); font-weight: normal;">(税込・送料無料)</span></div>
+                    </div>
+
+                    <a href="#order-form" class="cta-btn">🥬 初回50%OFFで試してみる</a>
+                </div>
+
+                <div class="hero-img-wrap fade-in">
+                    <img src="images/hero.png" alt="鮮やかな有機野菜お試しボックス">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem">
+        <div class="container">
+            <h2 class="section-title fade-in">こんなお悩み、ありませんか？</h2>
+            <p class="section-sub fade-in">毎日の食事だからこそ、本当に安心できる美味しいものを選びたい。</p>
+
+            <div class="problem-grid">
+                <div class="problem-card fade-in">
+                    <h3>😩 スーパーの野菜の味が薄い…</h3>
+                    <p>水っぽく味の薄い野菜ばかりで、子どもが野菜嫌いになってしまい困っている。</p>
+                </div>
+                <div class="problem-card fade-in">
+                    <h3>🥦 安全な野菜を選びきれない…</h3>
+                    <p>農薬や添加物が気になるけれど、近所にオーガニック専門のスーパーがない。</p>
+                </div>
+                <div class="problem-card fade-in">
+                    <h3>⏱️ 買い物と献立づくりに疲れた…</h3>
+                    <p>仕事や育児で忙しく、健康的な献立を毎日考えて買い出しに行く時間がない。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title fade-in">ベジタブル・マルシェが選ばれる 3つの理由</h2>
+            <p class="section-sub fade-in">圧倒的な新鮮さと安心感をお約束します。</p>
+
+            <div class="feature-item fade-in">
+                <div class="feature-img">
+                    <img src="images/farm.png" alt="豊かな自然の農場">
+                </div>
+                <div class="feature-text">
+                    <div class="feature-num">01</div>
+                    <h3 class="feature-title">収穫から最短でお届け！「朝採れ」の圧倒的鮮度</h3>
+                    <p>契約農家で毎朝丁寧に手摘みされた野菜をその日のうちに発送。葉物のシャキシャキ感と根菜のみずみずしさが段違いです。</p>
+                </div>
+            </div>
+
+            <div class="feature-item fade-in">
+                <div class="feature-img">
+                    <img src="images/hero.png" alt="彩り豊かなオーガニック野菜">
+                </div>
+                <div class="feature-text">
+                    <div class="feature-num">02</div>
+                    <h3 class="feature-title">栽培期間中「農薬・化学肥料 100%不使用」</h3>
+                    <p>厳しい自社基準をクリアした土壌で育てられた野菜のみを厳選。皮ごと安心して召し上がっていただけます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title fade-in">お客様からの喜びの声</h2>
+            <p class="section-sub fade-in">満足度 98.2%！たくさんのご家庭で愛されています。</p>
+
+            <div class="voice-grid">
+                <div class="voice-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p>「トマトを一口食べて感動しました！甘みが濃くて、子どもたちが取り合いになって食べたのには驚きました。」</p>
+                    <div class="voice-user">30代・2児のママ（東京都）</div>
+                </div>
+                <div class="voice-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p>「同梱されているシェフ監修のレシピカードが本当に便利。珍しい旬の野菜も美味しく料理できます。」</p>
+                    <div class="voice-user">40代・共働きご夫婦（神奈川県）</div>
+                </div>
+                <div class="voice-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p>「定期便の回数縛りがないので安心して試せました。今では毎週の到着が家族の楽しみです。」</p>
+                    <div class="voice-user">50代・主婦（埼玉県）</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title fade-in">よくあるご質問</h2>
+            <div class="faq-list">
+                <div class="faq-item fade-in">
+                    <div class="faq-q">定期購入の「回数縛り」はありますか？</div>
+                    <div class="faq-a">いいえ、一切ありません。お試しセットご購入後、いつでも解約・スキップが可能です。</div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-q">どんな野菜が届きますか？</div>
+                    <div class="faq-a">その時期に最も美味しい旬の野菜を8〜10種類厳選してお届けします。（例：完熟トマト、甘い有機ニンジン、朝採れレタス等）</div>
+                </div>
+                <div class="faq-item fade-in">
+                    <div class="faq-q">送料はかかりますか？</div>
+                    <div class="faq-a">初回限定お試しボックスは「全国送料無料」でお届けいたします。</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form / CTA -->
+    <section class="order-section" id="order-form">
+        <div class="container">
+            <div class="form-box fade-in">
+                <h2 style="text-align: center; color: var(--primary-dark); font-size: 1.8rem; margin-bottom: 0.5rem;">
+                    初回限定お試しボックス（1,980円）
+                </h2>
+                <p style="text-align: center; color: var(--text-sub); margin-bottom: 2rem;">
+                    下記フォームにご入力の上、「申し込みを確定する」ボタンを押してください。
+                </p>
+
+                <form onsubmit="event.preventDefault(); alert('ご注文ありがとうございます！テスト送信が完了しました。');">
+                    <div class="form-group">
+                        <label>お名前 <span>*</span></label>
+                        <input type="text" class="form-control" placeholder="山田 太郎" required>
+                    </div>
+                    <div class="form-group">
+                        <label>メールアドレス <span>*</span></label>
+                        <input type="email" class="form-control" placeholder="example@organic.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>お届け先ご住所 <span>*</span></label>
+                        <input type="text" class="form-control" placeholder="東京都渋谷区1-2-3" required>
+                    </div>
+                    <div class="form-group">
+                        <label>お支払い方法</label>
+                        <select class="form-control">
+                            <option>クレジットカード決済（手数料無料）</option>
+                            <option>後払い（コンビニ・郵便局）</option>
+                            <option>Amazon Pay</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="cta-btn" style="margin-top: 1.5rem;">
+                        🛒 50%OFF（1,980円）で今すぐ申し込む
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Veggie Marche Inc. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript for Animations -->
+    <script>
+        // Scroll Fade-in Animation Observer
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
